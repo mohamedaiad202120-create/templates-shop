@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حزمة قوالب الطباعة للمصورين</title>
+<meta name="description" content="٧ قوالب فوتوشوب جاهزة لطباعة صور العملاء بمقاسات ١٥×٢١ و٢٠×٣٠ و١٥×٢٨، مع دليل عربي خطوة بخطوة ومرجع مقاسات الطباعة.">
+<meta property="og:title" content="حزمة قوالب الطباعة للمصورين">
+<meta property="og:description" content="٧ قوالب PSD جاهزة + دليل عربي + مرجع مقاسات. 150 جنيه أول أسبوع.">
+<meta property="og:image" content="cover.png">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16120e; --muted:#6d635a; --line:#e9e1d7; --bg:#fbf8f4; --card:#fff;
+    --accent:#15654f; --wa:#1faa53; --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Cairo","Segoe UI",Tahoma,system-ui,sans-serif;
+    line-height:1.75; font-size:17px; text-align:right; padding-bottom:92px;
+  }
+  img{max-width:100%; display:block; height:auto}
+  .wrap{max-width:660px; margin:0 auto; padding:0 18px}
+  a{color:var(--accent)}
+  .hero{padding:26px 0 6px}
+  .eyebrow{
+    display:inline-block; font-size:13px; font-weight:600; color:var(--accent);
+    background:#e7f1ec; border-radius:999px; padding:5px 12px;
+  }
+  h1{font-size:30px; line-height:1.35; font-weight:800; margin:14px 0 8px}
+  .lede{color:var(--muted); font-size:17px; margin:0 0 18px}
+  .cover{border-radius:var(--radius); overflow:hidden; border:1px solid var(--line);
+    background:var(--card); box-shadow:0 12px 30px rgba(30,20,10,.10)}
+  .cover img{width:100%}
+  .price-card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:16px 18px; margin:18px 0 0; display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px}
+  .price{font-size:30px; font-weight:800; line-height:1}
+  .price small{font-size:15px; font-weight:600; color:var(--muted)}
+  .old{color:var(--muted); text-decoration:line-through; font-size:16px; font-weight:600}
+  .tag{font-size:13px; font-weight:600; color:#8a4b00; background:#fff1dc; border-radius:999px; padding:4px 10px}
+  .btn{display:flex; align-items:center; justify-content:center; gap:10px; width:100%;
+    margin-top:14px; padding:15px 18px; border-radius:14px; background:var(--wa); color:#fff;
+    text-decoration:none; font-size:18px; font-weight:800; box-shadow:0 8px 18px rgba(31,170,83,.25)}
+  .btn svg{width:22px; height:22px; flex:0 0 auto}
+  .btn.ghost{background:#fff; color:var(--accent); border:1.5px solid var(--accent); box-shadow:none}
+  section{padding:30px 0 4px}
+  h2{font-size:22px; font-weight:800; margin:0 0 4px}
+  .sub{color:var(--muted); font-size:15px; margin:0 0 16px}
+  ul.inside{list-style:none; margin:0; padding:0; border:1px solid var(--line);
+    border-radius:var(--radius); background:var(--card); overflow:hidden}
+  ul.inside li{padding:13px 16px; border-bottom:1px solid var(--line); display:flex; gap:10px; align-items:flex-start}
+  ul.inside li:last-child{border-bottom:0}
+  ul.inside b{font-weight:600}
+  ul.inside .dim{color:var(--muted); font-size:15px}
+  .dot{width:7px; height:7px; border-radius:50%; background:var(--accent); margin-top:10px; flex:0 0 auto}
+  .gallery{display:grid; gap:14px}
+  figure{margin:0; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+  figure img{width:100%}
+  figcaption{padding:10px 14px 12px; font-size:15px; color:var(--muted); border-top:1px solid var(--line)}
+  figcaption b{color:var(--ink); font-weight:600}
+  ol.steps{list-style:none; counter-reset:s; margin:0; padding:0; display:grid; gap:12px}
+  ol.steps li{counter-increment:s; position:relative; background:var(--card); border:1px solid var(--line);
+    border-radius:14px; padding:14px 58px 14px 16px; font-size:16px}
+  ol.steps li::before{content:counter(s); position:absolute; right:14px; top:12px; width:30px; height:30px;
+    border-radius:50%; background:#e7f1ec; color:var(--accent); font-weight:800;
+    display:flex; align-items:center; justify-content:center; font-size:15px}
+  .pay{font-weight:800; letter-spacing:.5px; direction:ltr; unicode-bidi:embed; display:inline-block}
+  details{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:0; margin-bottom:10px}
+  summary{cursor:pointer; padding:14px 16px; font-weight:600; list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+"; float:left; color:var(--muted); font-weight:800}
+  details[open] summary::after{content:"–"}
+  details p{margin:0; padding:0 16px 14px; color:var(--muted); font-size:16px}
+  footer{margin-top:34px; padding:22px 0 10px; border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+  .bar{position:fixed; inset-inline:0; bottom:0; z-index:10; background:rgba(251,248,244,.96);
+    border-top:1px solid var(--line); backdrop-filter:blur(6px)}
+  .bar .inner{max-width:660px; margin:0 auto; padding:10px 18px; display:flex; align-items:center; gap:12px}
+  .bar .p{font-weight:800; font-size:20px; line-height:1.1}
+  .bar .p span{display:block; font-size:12px; font-weight:600; color:var(--muted)}
+  .bar .btn{margin:0; flex:1; padding:13px 14px; font-size:16px}
+  @media (min-width:560px){
+    h1{font-size:36px}
+    .gallery{grid-template-columns:1fr 1fr}
+    body{padding-bottom:0}
+    .bar{display:none}
+  }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+
+  <div class="hero">
+    <span class="eyebrow">حزمة قوالب جاهزة للمصورين</span>
+    <h1>حزمة قوالب الطباعة للمصورين</h1>
+    <p class="lede">٧ قوالب فوتوشوب مفتوحة الطبقات، بمقاسات الطباعة المعتادة. تحط صور العميل، وتطلع الشيت جاهز للمطبعة في دقيقتين.</p>
+
+    <div class="cover">
+      <img src="cover.png" alt="غلاف الحزمة: سبعة قوالب طباعة بمقاساتها" width="1600" height="1600">
+    </div>
+
+    <div class="price-card">
+      <div class="price">150 جنيه <small>/ الحزمة كاملة</small></div>
+      <div class="old">200 جنيه</div>
+      <div class="tag">أول أسبوع بـ150</div>
+    </div>
+
+    <a class="btn" href="https://wa.me/201020020574?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%8A%20%D8%AD%D8%B2%D9%85%D8%A9%20%D9%82%D9%88%D8%A7%D9%84%D8%A8%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D9%84%D9%84%D9%85%D8%B5%D9%88%D8%B1%D9%8A%D9%86">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+      اطلب على واتساب
+    </a>
+  </div>
+
+  <section>
+    <h2>إيه اللي جوه الحزمة</h2>
+    <p class="sub">سبعة قوالب مفتوحة الطبقات بدقة 300 dpi، وكل قالب معمول لمقاس طباعة معين.</p>
+    <ul class="inside">
+      <li><span class="dot"></span><div><b>شيت 15×28 سم</b> — فيه 8 صور مقاس 4×6، الأشهر في شغل الأفراح والمناسبات.</div></li>
+      <li><span class="dot"></span><div><b>شيت 10×15 سم للباسبور</b> — فيه 6 صور باسبور 3.5×4.5 جاهزة للتقطيع.</div></li>
+      <li><span class="dot"></span><div><b>شيت A4</b> — فيه 4 صور مقاس 9×13.</div></li>
+      <li><span class="dot"></span><div><b>شيت 13×18 سم</b> — فيه 4 صور مقاس 6×9.</div></li>
+      <li><span class="dot"></span><div><b>فريمين كارت 10×15</b> — تصميمين مختلفين لإطارات الصور.</div></li>
+      <li><span class="dot"></span><div><b>فريم بولارويد</b> — للصور الكاجوال والبوستات.</div></li>
+      <li><span class="dot"></span><div><b>دليل عربي خطوة بخطوة</b> — من فتح الملف لحد التصدير للمطبعة. <span class="dim">PDF</span></div></li>
+      <li><span class="dot"></span><div><b>مرجع مقاسات الطباعة</b> — كل المقاسات بالسنتيمتر والبكسل. <span class="dim">PDF</span></div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>شكل القوالب</h2>
+    <p class="sub">المربعات الرمادية دي أماكن الصور. بتفتح القالب، بتحط صور العميل مكانها، وخلاص.</p>
+    <div class="gallery">
+      <figure>
+        <img src="preview-1.png" alt="شيت 15×28 سم فيه 8 صور مقاس 4×6" width="482" height="900" loading="lazy">
+        <figcaption><b>شيت 15×28</b> — 8 صور 4×6</figcaption>
+      </figure>
+      <figure>
+        <img src="preview-2.png" alt="شيت 10×15 سم فيه 6 صور باسبور 3.5×4.5" width="600" height="900" loading="lazy">
+        <figcaption><b>شيت الباسبور 10×15</b> — 6 صور 3.5×4.5</figcaption>
+      </figure>
+      <figure>
+        <img src="preview-3.png" alt="شيت A4 فيه 4 صور مقاس 9×13" width="636" height="900" loading="lazy">
+        <figcaption><b>شيت A4</b> — 4 صور 9×13</figcaption>
+      </figure>
+      <figure>
+        <img src="preview-4.png" alt="فريم كارت كلاسيك 10×15" width="600" height="900" loading="lazy">
+        <figcaption><b>فريم الكارت 10×15</b> — التصميمين الكلاسيك مع بعض</figcaption>
+      </figure>
+      <figure>
+        <img src="preview-5.png" alt="فريم بولارويد" width="740" height="900" loading="lazy">
+        <figcaption><b>فريم بولارويد</b></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>إزاي تشتري</h2>
+    <p class="sub">الدفع فودافون كاش أو إنستاباي، والملفات بتوصلك على واتساب.</p>
+    <ol class="steps">
+      <li>حوّل <b>150 جنيه</b> (السعر العادي 200) على فودافون كاش أو إنستاباي على الرقم <span class="pay">01020020574</span>.</li>
+      <li>ابعت صورة التحويل على واتساب على نفس الرقم.</li>
+      <li>يوصلك لينك التحميل على طول، ومعاه الدليل ومرجع المقاسات.</li>
+    </ol>
+    <a class="btn ghost" href="https://wa.me/201020020574?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%8A%20%D8%AD%D8%B2%D9%85%D8%A9%20%D9%82%D9%88%D8%A7%D9%84%D8%A8%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D9%84%D9%84%D9%85%D8%B5%D9%88%D8%B1%D9%8A%D9%86">كلّمني على واتساب الأول</a>
+  </section>
+
+  <section>
+    <h2>أسئلة متكررة</h2>
+    <details>
+      <summary>بيشتغل على أنهي إصدار فوتوشوب؟</summary>
+      <p>بيشتغل على فوتوشوب 7 وأي إصدار أحدث منه، لأن الملفات PSD عادية بطبقات مفتوحة.</p>
+    </details>
+    <details>
+      <summary>الصور اللي في القوالب دي صوري؟</summary>
+      <p>لأ، دي أماكن فاضية (Placeholders). بتفتح القالب وبتستبدلها بصور العميل.</p>
+    </details>
+    <details>
+      <summary>ينفع أغيّر المقاس؟</summary>
+      <p>أيوه، الملفات PSD والطبقات مفتوحة، فتقدر تعدّل المقاسات والخطوط والألوان زي ما تحب.</p>
+    </details>
+    <details>
+      <summary>بستلم إيه بالظبط بعد الدفع؟</summary>
+      <p>٧ ملفات PSD + دليل عربي خطوة بخطوة + مرجع مقاسات الطباعة، كلهم على لينك تحميل واحد.</p>
+    </details>
+  </section>
+
+  <footer>
+    <p>حزمة قوالب الطباعة للمصورين — للاستفسار والطلب: <span class="pay">01020020574</span> على واتساب.</p>
+    <p>الحزمة ملفات رقمية بتتحمّل بعد الدفع.</p>
+  </footer>
+
+</main>
+
+<div class="bar">
+  <div class="inner">
+    <div class="p">150 جنيه <span>بدل 200</span></div>
+    <a class="btn" href="https://wa.me/201020020574?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%8A%20%D8%AD%D8%B2%D9%85%D8%A9%20%D9%82%D9%88%D8%A7%D9%84%D8%A8%20%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%20%D9%84%D9%84%D9%85%D8%B5%D9%88%D8%B1%D9%8A%D9%86">اطلب على واتساب</a>
+  </div>
+</div>
+
+</body>
+</html>
